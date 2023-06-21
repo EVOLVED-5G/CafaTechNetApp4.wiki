@@ -1,8 +1,29 @@
 # Scan of repo: Telefonica/Evolved5g-CafaTechNetApp4
 
 ***
- 
-Good work. No vulnerabilities found.
+
+## Summary
+
+| Severity | Number of vulnerabilities |
+|---|---|
+| HIGH | 5 |
+| MEDIUM | 2 |
+| LOW | 2 |
 
 ***
-Date: 2023-06-14
+
+
+## Vulnerabilities
+|  Severity | ID | Title | PkgName | InstalledVersion | FixedVersion |
+|---|---|---|---|---|---|
+|HIGH|[CVE-2023-30861](https://nvd.nist.gov/vuln/detail/CVE-2023-30861)|Cookie header|Flask|2.2.2|2.2.5, 2.3.2|
+|HIGH|[CVE-2023-25577](https://nvd.nist.gov/vuln/detail/CVE-2023-25577)|high resource usage when parsing multipart form data with many fields|Werkzeug|2.2.2|2.2.3|
+|HIGH|[CVE-2022-23491](https://nvd.nist.gov/vuln/detail/CVE-2022-23491)|python-certifi: untrusted root certificates|certifi|2021.10.8|2022.12.7|
+|HIGH|[CVE-2023-0286](https://nvd.nist.gov/vuln/detail/CVE-2023-0286)|X.400 address type confusion in X.509 GeneralName|cryptography|38.0.4|39.0.1|
+|HIGH|[CVE-2022-42969](https://nvd.nist.gov/vuln/detail/CVE-2022-42969)|The py library through 1.11.0 for Python allows remote attackers to co ...|py|1.11.0||
+|MEDIUM|[CVE-2023-23931](https://nvd.nist.gov/vuln/detail/CVE-2023-23931)|memory corruption via immutable objects|cryptography|38.0.4|39.0.1|
+|MEDIUM|[CVE-2023-32681](https://nvd.nist.gov/vuln/detail/CVE-2023-32681)|Unintended leak of Proxy-Authorization header|requests|2.26.0|2.31.0|
+|LOW|[CVE-2023-23934](https://nvd.nist.gov/vuln/detail/CVE-2023-23934)|cookie prefixed with = can shadow unprefixed cookie|Werkzeug|2.2.2|2.2.3|
+|LOW|[GHSA-5cpq-8wj7-hf2v](https://nvd.nist.gov/vuln/detail/GHSA-5cpq-8wj7-hf2v)|Vulnerable OpenSSL included in cryptography wheels|cryptography|38.0.4|41.0.0|
+***
+Date: 2023-06-21
