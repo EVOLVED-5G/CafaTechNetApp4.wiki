@@ -34,6 +34,6 @@
 |low|Dominios expuestos|FT_URL= 'https://openshift-epg.hi.inet|[pac/Jenkins-deploy.groovy](https://github.com/Telefonica/Evolved5g-CafaTechNetApp4/blob/4d06cc7ad21cab69adf07ede321aac50110d7338/pac/Jenkins-deploy.groovy#L13-L13)|[Update repo in Telefonica repo](https://github.com/Telefonica/Evolved5g-CafaTechNetApp4/commit/4d06cc7ad21cab69adf07ede321aac50110d7338)|Alejandro Molina Sanchez|2022-09-19 09:57|
 |low|Dominios expuestos|FT_URL= 'https://openshift-epg.hi.inet|[pac/Jenkins-destroy.groovy](https://github.com/Telefonica/Evolved5g-CafaTechNetApp4/blob/4d06cc7ad21cab69adf07ede321aac50110d7338/pac/Jenkins-destroy.groovy#L13-L13)|[Update repo in Telefonica repo](https://github.com/Telefonica/Evolved5g-CafaTechNetApp4/commit/4d06cc7ad21cab69adf07ede321aac50110d7338)|Alejandro Molina Sanchez|2022-09-19 09:57|
 ***
-Date: 2023-10-23
+Date: 2023-10-26
 
 
